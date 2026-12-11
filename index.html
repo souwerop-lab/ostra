@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostra: close the month, keep the receipts</title>
+<meta name="description" content="Ostra reads invoices, contracts and bank lines, then drafts month-end entries with the source document attached. You approve. Demo project.">
+<meta property="og:title" content="Ostra: close the month, keep the receipts">
+<meta property="og:description" content="An AI agent for month-end close. Every entry keeps its source document. Demo project.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://souwerop-lab.github.io/ostra/">
+<meta property="og:image" content="https://souwerop-lab.github.io/ostra/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050607">
+<link rel="preload" href="assets/fonts/Geist-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero.jpg" as="image" type="image/jpeg">
+<link rel="canonical" href="https://souwerop-lab.github.io/ostra/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=mxiod438">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="logo" href="./" aria-label="Ostra, home">Ostra</a>
+  <nav class="nav" id="mnav" aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#roles">Your role</a>
+    <a href="#security">Security</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn--ghost" href="#waitlist">Join the waitlist</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero__media">
+      <img class="hero__img" src="assets/img/hero.jpg" alt="A stack of thin glass document sheets joined by fine glowing threads." width="1671" height="941" fetchpriority="high">
+    </div>
+    <div class="hero__text">
+      <h1 id="hero-h" class="mask"><span class="ln"><span>Month-end,</span></span> <span class="ln"><span>minus the mess.</span></span></h1>
+      <p class="lede rise">Built for accounting teams. Ostra reads invoices, contracts and bank lines, then drafts every entry with its source document attached. You approve.</p>
+      <p class="actions rise"><a class="btn" href="#waitlist">Join the waitlist</a><a class="link" href="#roles">Try the demo queue</a></p>
+    </div>
+  </section>
+
+  <section class="split" id="how" aria-labelledby="how-h">
+    <figure class="split__media frame"><img src="assets/img/edge.jpg" alt="Close-up of the stacked glass edges with threads crossing the gaps." width="1254" height="1254" loading="lazy"></figure>
+    <div class="split__text">
+      <h2 id="how-h" class="mask"><span class="ln"><span>Every entry keeps</span></span> <span class="ln"><span>its receipt.</span></span></h2>
+      <ol class="steps rise">
+        <li><b>Read</b><span>Amounts, dates and counterparties from PDFs, scans and exports.</span></li>
+        <li><b>Match</b><span>Each line paired with the bank statement and the purchase order.</span></li>
+        <li><b>Trace</b><span>The source page attached before the entry reaches you.</span></li>
+        <li><b>Export</b><span>Approved entries leave as CSV or go straight to QuickBooks, Xero or NetSuite.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="split split--flip" id="roles" aria-labelledby="roles-h">
+    <figure class="split__media queue" aria-label="Example review queue">
+      <div class="q" id="q">
+        <div class="q__head"><span>March close</span><span id="qcount" aria-live="polite">3 of 4 matched</span></div>
+        <ul>
+          <li><button type="button" class="q__row" data-i="0" aria-expanded="false"><span class="q__n">Northwind Freight</span><span class="q__s">INV-2041 &middot; p.2</span><b>$4,280.00</b><i class="ok">Matched</i></button></li>
+          <li><button type="button" class="q__row" data-i="1" aria-expanded="false"><span class="q__n">Cobalt Cloud</span><span class="q__s">Contract &middot; p.7</span><b>$1,950.00</b><i class="ok">Matched</i></button></li>
+          <li><button type="button" class="q__row" data-i="2" aria-expanded="false"><span class="q__n">Harbor Office Supply</span><span class="q__s">INV-0917 &middot; p.1</span><b>$612.40</b><i class="ok">Matched</i></button></li>
+          <li class="hold"><button type="button" class="q__row" data-i="3" aria-expanded="false"><span class="q__n">Bank fee</span><span class="q__s">No document found</span><b>$35.00</b><i>Held</i></button></li>
+        </ul>
+        <div class="q__src" id="qsrc" aria-live="polite"><p class="q__hint">Select a line to open its source page.</p></div>
+        <div class="q__foot"><span>Example data</span><span class="q__acts"><button class="q__undo" type="button" id="undo" hidden>Undo</button><button class="q__btn" type="button" id="appr">Approve 3</button></span></div>
+      </div>
+    </figure>
+    <div class="split__text">
+      <h2 id="roles-h" class="mask"><span class="ln"><span>Ostra prepares.</span></span> <span class="ln"><span>You approve.</span></span></h2>
+      <div class="prose rise">
+        <p>Anything Ostra can&rsquo;t match against the bank is held back, not guessed.</p>
+        <p>Your reviewers see a short queue and approve or return each entry. Nothing posts on its own.</p>
+        <p>Auditors get one exportable log with the document, the match and the approval behind every entry.</p>
+        <p class="stat"><b>9 days &rarr; 4</b><span>Average close time at a pilot team (example figures).</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wide" id="security" aria-labelledby="sec-h">
+    <figure class="wide__media frame"><img src="assets/img/top.jpg" alt="View from above: three threads meet at one warm point of light on the sheet below." width="1254" height="1254" loading="lazy"></figure>
+    <div class="wide__text">
+      <h2 id="sec-h" class="mask"><span class="ln"><span>Your books stay yours.</span></span></h2>
+      <ul class="facts rise">
+        <li>Encrypted in transit and at rest, stored in the region you choose: EU (Frankfurt) or US (Virginia).</li>
+        <li>Never used to train models, ours or anyone else&rsquo;s.</li>
+        <li>Read-only by default. Posting is a separate switch, off until you turn it on.</li>
+      </ul>
+      <div class="secpack rise">
+        <button class="btn btn--ghost" type="button" id="packbtn" aria-expanded="false" aria-controls="packform">Request the security pack</button>
+        <form class="packform" id="packform" novalidate hidden>
+          <label for="pemail" class="lbl">Work email</label>
+          <input id="pemail" type="email" maxlength="254" inputmode="email" autocomplete="email" placeholder="you@company.com">
+          <button class="btn" type="submit">Send the pack</button>
+          <p class="err" id="pemail-err" role="alert"></p>
+          <p class="done" id="pdone" role="status" hidden>Requested. This is a demo, so nothing was sent.</p>
+        </form>
+        <p class="note">Includes the questionnaire answers and the SOC 2 audit timeline (example). Questions: <a class="mail" href="mailto:security@ostra.example">security@ostra.example</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof" id="team" aria-labelledby="proof-h">
+    <h2 id="proof-h" class="mask"><span class="ln"><span>Who is behind Ostra.</span></span></h2>
+    <p class="proof__tag rise">Example content for a fictional company.</p>
+    <div class="proof__grid rise">
+      <figure class="quote">
+        <blockquote><p>March took us nine days. With Ostra it took four, and our auditor stopped asking where each number came from.</p></blockquote>
+        <figcaption><span class="av" aria-hidden="true">MK</span><span><b>Marta Kessler</b>Finance Controller, Larch &amp; Finch Ltd (example)</span></figcaption>
+      </figure>
+      <ul class="trust">
+        <li><b>SOC 2 Type II</b><span>Audit in progress, report expected Q3 (example).</span></li>
+        <li><b>Data regions</b><span>EU (Frankfurt) and US (Virginia). Pick one per workspace (example).</span></li>
+        <li><b>Founders</b><span>Two former finance-systems engineers. Daniel Rhodes and Priya Nair (example).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="price" id="pricing" aria-labelledby="price-h">
+    <h2 id="price-h" class="mask"><span class="ln"><span>One plan.</span></span></h2>
+    <p class="amount rise"><span>$480</span> per team, per month, from launch</p>
+    <ul class="terms rise"><li>Free pilot of your first close when you join the waitlist.</li><li>$480 price held for 12 months after launch.</li><li>After that, the list price applies. Nothing is charged until you choose to continue.</li></ul>
+    <p class="incl rise">Unlimited documents and entries, up to five reviewers, bank feeds and PDF imports, an exportable audit log.</p>
+    <p class="actions rise"><a class="btn" href="#waitlist">Join the waitlist</a></p>
+    <p class="note rise">Ostra is not open yet. All terms here are examples.</p>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h" class="mask"><span class="ln"><span>Questions.</span></span></h2>
+    <div class="faq__list rise">
+      <details><summary>What if Ostra reads a number wrong?</summary><p>Every figure is shown next to the page it came from. You approve each entry, and a mismatch with the bank is held back instead of posted.</p></details>
+      <details><summary>Which files does it read?</summary><p>PDFs, scans, spreadsheets and CSV exports, plus bank feeds. Entries leave as CSV or through the QuickBooks, Xero and NetSuite connectors.</p></details>
+      <details><summary>Can we delete our data?</summary><p>Yes. Delete a close, or the whole workspace, at any time. Backups are purged within 30 days.</p></details>
+      <details><summary>Who is responsible for the books?</summary><p>You are. Ostra prepares; your reviewers approve. Nothing posts without a person.</p></details>
+    </div>
+  </section>
+
+  <section class="wait" id="waitlist" aria-labelledby="wait-h">
+    <div class="wait__media"><img src="assets/img/hero.jpg" alt="" width="1671" height="941" loading="lazy"></div>
+    <div class="wait__text">
+      <h2 id="wait-h" class="mask"><span class="ln"><span>Close the month.</span></span> <span class="ln"><span>Keep the receipts.</span></span></h2>
+      <form class="form rise" id="form" novalidate>
+        <label for="email" class="lbl">Work email</label>
+        <input id="email" type="email" maxlength="254" name="email" inputmode="email" autocomplete="email" placeholder="you@company.com" required>
+        <p class="err" id="email-err" role="alert"></p>
+        <label for="sys" class="lbl">Accounting system <span>(optional)</span></label>
+        <select id="sys" name="system" autocomplete="off"><option value="">Choose one</option><option>QuickBooks</option><option>Xero</option><option>NetSuite</option><option>Spreadsheets</option><option>Other</option></select>
+        <button class="btn" type="submit">Join the waitlist</button>
+        <p class="ok" id="ok" role="status" tabindex="-1" hidden>You&rsquo;re on the list. This is a demo, so nothing was sent. <button type="button" class="again" id="again">Use another email</button></p>
+      </form>
+      <p class="note rise">Teams are invited in batches, every second Friday (example). You get one email with a pilot date. No newsletter.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="logo">Ostra</span>
+  <p>Demo project, fictional company.</p>
+  <nav class="foot__links" aria-label="Footer"><a href="mailto:hello@ostra.example">hello@ostra.example</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</footer>
+
+<script src="assets/site.js?v=mxiod438"></script>
+<script src="assets/s3d.js?v=mxiod438"></script>
+</body>
+</html>
